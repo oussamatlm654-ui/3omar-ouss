@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+                <style>.lw { font-size: 60px; font-family: Arial, Helvetica, sans-serif; }</style>
+            </head>
+            <body>
+                
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشروعي المدرسي | Instagram Edition</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+    body { 
+      font-family: 'Tajawal', sans-serif; 
+      margin: 0; 
+      background-color: #0f172a; 
+      color: #e2e8f0; 
+      transition: all 0.4s ease;
+    }
+
+    header { 
+      background: linear-gradient(135deg, #1e293b, #0f172a); 
+      color: #fbbf24; 
+      padding: 40px 20px; 
+      text-align: center; 
+      border-bottom: 2px solid #334155;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    }
+
+    .container { 
+      padding: 30px 20px; 
+      max-width: 900px; 
+      margin: auto; 
+    }
+
+    /* إعادة التأثيرات والتحريك */
+    section { 
+      background: #1e293b; 
+      margin-bottom: 25px; 
+      padding: 30px; 
+      border-radius: 16px; 
+      border: 1px solid #334155;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+      line-height: 2.2; 
+      text-align: justify;
+      animation: slideUp 0.6s ease-out; /* تأثير الظهور */
+      transition: 0.3s;
+    }
+
+    section:hover { 
+      border-color: #fbbf24;
+      transform: translateY(-5px); /* تأثير الارتفاع عند الحوامة */
+    }
+
+    h2 { 
+      color: #fbbf24; 
+      font-size: 1.5rem;
+      margin-top: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      width: 5px;
+      height: 25px;
+      background: #fbbf24;
+      display: inline-block;
+      border-radius: 10px;
+    }
+
+    .teacher-note {
+      background: rgba(251, 191, 36, 0.1);
+      border-right: 5px solid #fbbf24;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-weight: bold;
+      color: #fbbf24;
+    }
+
+    .insta-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .insta-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 2px solid #fbbf24;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+
+    .insta-img:hover {
+      transform: scale(1.15) rotate(5deg);
+    }
+
+    .btn { 
+      position: fixed; 
+      bottom: 30px; 
+      left: 30px; 
+      background: linear-gradient(45deg, #fbbf24, #f59e0b); 
+      color: #0f172a; 
+      padding: 12px 25px; 
+      border: none; 
+      border-radius: 12px; 
+      cursor: pointer; 
+      font-weight: bold;
+      z-index: 1000;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(251,191,36,0.3);
+    }
+
+    footer { 
+      text-align: center; 
+      padding: 25px; 
+      background: #020617; 
+      color: #94a3b8; 
+      margin-top: 50px;
+    }
+
+    .hidden { display: none; opacity: 0; }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* تخصيص شريط التمرير */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+  </style>
+
+
+
+<button class="btn" onclick="showPage()" id="toggleBtn" style="background: linear-gradient(45deg, rgb(251, 191, 36), rgb(245, 158, 11));">حول تطبيق Instagram ✨</button>
+
+<header>
+  <h1>مشروعي المدرسي</h1>
+  <p style="color: #94a3b8; margin-top: 10px;">بإشراف الطالبين: مسعودي عمر &amp; قاري أسامة إبن زيد</p>
+</header>
+
+<div class="container" id="mainPage">
+  <section>
+    <h2>حول المشروع</h2>
+    <p>يعتبر هذا المشروع ثمرة جهد تعاوني يهدف إلى دمج مهارات البرمجة الحديثة مع المحتوى التعليمي الهادف، حيث تم تصميم الموقع ليكون نموذجاً للمنصات الرقمية التي تحاكي تطور الويب. نركز في هذا العمل على تقديم واجهة مستخدم مريحة تعتمد على الوضع الداكن لتقليل إجهاد العين، مع ضمان سلاسة التنقل وسرعة استجابة العناصر البرمجية.</p>
+  </section>
+
+  <section>
+    <h2>أهمية الوسائل الرقمية</h2>
+    <p>إن التحول الرقمي الذي نعيشه اليوم يفرض علينا فهم الأدوات البرمجية التي تشغل العالم من حولنا، فالموقع ليس مجرد نصوص وصور، بل هو هيكل برمجي متكامل يعتمد على التنسيق الدقيق بين اللغات البرمجية الأساسية. ومن خلال هذا المحتوى، نسعى لتوضيح كيف يمكن للتكنولوجيا أن تكون وسيلة فعالة لنشر المعرفة وتسهيل التواصل الأكاديمي.</p>
+  </section>
+</div>
+
+<div class="container hidden" id="secondPage">
+  <section>
+    <h2>منصة Instagram: ثورة المحتوى البصري</h2>
+    
+    <div class="insta-gallery">
+      <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=200" class="insta-img" alt="1">
+      <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=200" class="insta-img" alt="2">
+      <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?w=200" class="insta-img" alt="3">
+    </div>
+
+    <p>
+      يعد تطبيق **إنستغرام (Instagram)** اليوم الرائد الأول في عالم المحتوى البصري الرقمي، حيث استطاع منذ إطلاقه في عام 2010 أن يغير جذرياً طريقة استهلاكنا للمعلومات وتفاعلنا الاجتماعي. لا يقتصر التطبيق على كونه منصة لمشاركة الصور الفنية فحسب، بل تحول إلى بيئة تقنية متكاملة تدعم الفيديوهات القصيرة "Reels" التي أصبحت لغة العصر، والقصص اليومية "Stories" التي تمنح المستخدمين القدرة على توثيق لحظاتهم بشكل لحظي وتفاعلي. تعتمد قوة إنستغرام على خوارزميات ذكية تربط الأشخاص باهتماماتهم الحقيقية، مما خلق فضاءً واسعاً للتعلم والابتكار بعيداً عن الطرق التقليدية المملة. ومن الناحية التقنية، فإن المنصة توفر أدوات تحرير متقدمة وفلاتر تعتمد على الذكاء الاصطناعي، مما يسمح للمستخدمين العاديين بإنتاج محتوى ذو جودة احترافية.
+      <br><br>
+      تتجلى **إيجابيات إنستغرام** في قدرته الهائلة على كسر الحواجز الجغرافية والزمنية، حيث أتاح للمبدعين والطلاب الوصول إلى محتوى تعليمي مرئي وتبادل الخبرات مع الخبراء في جميع أنحاء العالم بلمسة زر واحدة. كما ساهم بشكل كبير في دعم الاقتصاد الرقمي من خلال تمكين المشاريع الناشئة والترويج للأعمال الحرفية والإبداعية عبر متجر إنستغرام، مما وفّر فرص عمل جديدة للشباب واستقطب استثمارات ضخمة في مجال التسويق عبر المؤثرين. ومن جانب آخر، يوفر التطبيق ميزات أمان وخصوصية متطورة، مثل التحكم في التعليقات وتقييد الحسابات المزعجة، مما يسمح للمستخدم بتشكيل بيئة رقمية آمنة تناسب تطلعاته.
+      <br><br>
+      ومع ذلك، تبرز **سلبيات** هامة وتحديات تقنية وسلوكية يجب الحذر منها، فالتصميم الجذاب للمنصة قد يؤدي إلى الانزلاق في فخ الإفراط في الاستخدام، مما يسبب هدر الوقت وتراجع الإنتاجية الدراسية والتركيز الذهني. كما يوجه الخبراء تحذيرات مستمرة من تأثير "المقارنة الاجتماعية" التي يفرضها المحتوى المصقول والمثالي، والذي قد لا يعكس الواقع الحقيقي، مما قد يولد شعوراً بالإحباط أو يؤثر على الصحة النفسية خاصة لدى فئة الشباب. إن الاستخدام الرشيد والواعي لهذه المنصة، وتحديد أوقات معينة لزيارتها، يضمن تحويلها من مجرد تطبيق ترفيهي يستهلك الوقت إلى سلاح معرفي وقوي يخدم الطالب في مسيرته الأكاديمية والمهنية ويفتح له أبواب الإبداع العالمي.
+    </p>
+
+    <div class="teacher-note">
+      <span>💡</span>
+      <span>ملاحظة: أستاذتنا العزيزة، لقد بذلنا جهداً كبيراً في برمجة وتنسيق هذا المشروع.. نتمنى أن ننال علامة جيدة تعكس تعبنا!</span>
+    </div>
+
+  </section>
+</div>
+
+<footer>
+  الموقع من تنفيذ: <b>مسعودي عمر</b> &amp; <b>قاري أسامة إبن زيد</b> <br>
+  جميع الحقوق محفوظة © 2026
+</footer>
+
+<script>
+  function showPage() {
+    const main = document.getElementById("mainPage");
+    const second = document.getElementById("secondPage");
+    const btn = document.getElementById("toggleBtn");
+
+    main.classList.toggle("hidden");
+    second.classList.toggle("hidden");
+
+    if (main.classList.contains("hidden")) {
+      btn.innerText = "العودة للرئيسية 🏠";
+      btn.style.background = "linear-gradient(45deg, #94a3b8, #64748b)";
+    } else {
+      btn.innerText = "حول تطبيق Instagram ✨";
+      btn.style.background = "linear-gradient(45deg, #fbbf24, #f59e0b)";
+    }
+  }
+</script>
+
+
+
+                <script>// Write JavaScript here</script>
+            
+        
+    </body>
